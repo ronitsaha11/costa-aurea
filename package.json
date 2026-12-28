@@ -1,0 +1,35 @@
+{
+  "name": "luxury-racer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18 <27"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:crazygames": "tsc --noEmit && vite build --mode crazygames",
+    "build:poki": "tsc --noEmit && vite build --mode poki",
+    "preview": "vite preview",
+    "start": "node server/serve.ts",
+    "compress": "node tools/compress.mjs",
+    "host": "npm run build && npm start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:cars": "node tools/build-car.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@fontsource-variable/saira": "^6.0.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
